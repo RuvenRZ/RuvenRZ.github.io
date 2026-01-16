@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+}
+body{
+    background-color: #00C0B0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+footer{
+    background-color: grey;
+    height: 190px;
+}
+header{
+    display:flex;
+    padding: 30px;
+    justify-content: center;
+    height: 140px;
+}
+header>nav{
+    display: flex;
+    justify-content: space-between;
+    
+}
+nav>a{
+    color: white;
+    font-size: 40px;
+    text-decoration: none;
+    margin-left: 40px;
+}
+header>img{
+    width: 1400px;
+    height: 140px;
+    position: absolute;
+    z-index: -1;
+    right:0px;
+    top: 0px;
+}
+header>h1{
+    color: white;
+    position: relative;
+    right: 275px;
+    text-align: center;
+}
+main{
+    padding: 100px 150px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+main td{
+    color: white;
+    font-size: 50px;
+    border: grey 10px solid;
+}
+table{
+    width: 1050px;
+    background-color: #00C0B0;
+    position: relative;
+    left: 120px
+    
+}
+article>div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 150px;
+}
+article div img{
+    width: 300px;
+    height: 300px;
+}
+.table_name{
+    color: white;
+    font-size: 80px;
+    display: inline;
+    white-space: nowrap;
+    position: relative;
+    left: 300px;
+}
+.top_name{
+    color: white;
+    font-size: 80px;
+    position: relative;
+    left: 300px;
+}
+tr{
+    background-color: #383838;
+    border: 0;
+}
+thead>tr{
+    background-color: #00C0B0;
+}
+.link{
+    font-size: 100px;
+    position: relative;
+    left: 280px;
+    text-decoration: none;
+    color: white;
+    top: 40px;
+    background-color: #383838;
+    padding: 50px;
+    border-radius: 35px;
+   
+}
+.weekly_teams{
+    display: flex;
+    flex-direction: column;
+}
+.name{
+    position: relative;
+    left: 83px;
+    bottom: 20px;
+}
+footer img{
+    width: 100px;
+    height: 100px;
+    margin: 40px;
+    position: relative;
+    left: 300px;
+}
+#weekly_match{
+    margin-top: 100px;
+    margin-bottom: 150px;
+}
